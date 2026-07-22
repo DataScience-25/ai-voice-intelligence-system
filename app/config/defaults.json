@@ -1,0 +1,20 @@
+{
+  "APP_HOST": "127.0.0.1",
+  "APP_PORT": "8050",
+  "APP_DEBUG": "false",
+  "WHISPER_MODEL": "small",
+  "WHISPER_DEVICE": "",
+  "WHISPER_TEMPERATURE": "0",
+  "WHISPER_BEAM_SIZE": "5",
+  "WHISPER_BEST_OF": "5",
+  "WHISPER_CONDITION_ON_PREVIOUS_TEXT": "false",
+  "WHISPER_INITIAL_PROMPT_SV": "Transkribera på svenska. Vanliga svenska ord i ljudet kan vara: jag, gillar, han, hon, som, rum.",
+  "SWEDISH_GLOSSARY_PATH": "./app/config/swedish_glossary.txt",
+  "SWEDISH_CORRECTIONS_PATH": "./app/config/swedish_corrections.json",
+  "DEFAULT_LANGUAGE": "en",
+  "SAMPLE_RATE": "16000",
+  "SILENCE_TOP_DB": "28",
+  "NOISE_REDUCTION_STRENGTH": "0.025",
+  "SENTIMENT_MODEL": "cardiffnlp/twitter-xlm-roberta-base-sentiment",
+  "SUMMARIZATION_MODEL": "facebook/bart-large-cnn"
+}

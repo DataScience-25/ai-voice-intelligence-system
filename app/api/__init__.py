@@ -1,0 +1,2 @@
+"""Optional REST API package."""
+
